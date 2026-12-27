@@ -1,0 +1,4 @@
+-- Run after connecting to the target database and creating table superstore.
+-- In psql, run this from the project root:
+-- \copy superstore FROM 'data/superstore_clean.csv' WITH (FORMAT csv, HEADER true, ENCODING 'UTF8')
+-- If reloading the same table, clear it first with: TRUNCATE TABLE superstore;
