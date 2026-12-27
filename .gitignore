@@ -1,0 +1,22 @@
+# Ignore local and generated files
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Local data files (remove this rule only if redistribution is allowed)
+data/*.xlsx
+data/*.csv
+
+# Local database runs and workspace scratch folders
+work/
+outputs/
+
+# Editor and operating system files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
