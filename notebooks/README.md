@@ -1,1 +1,3 @@
-# Notebooks`n`nAdd exploratory analysis notebooks here. The current project analysis is documented in the `reports/` folder and implemented in `src/clean_and_eda.ps1` and `sql/.
+# Notebooks
+
+Add exploratory analysis notebooks here. Current project analysis is documented in `reports/`, implemented in `src/clean_and_eda.ps1`, and explored with the queries in `sql/`.
